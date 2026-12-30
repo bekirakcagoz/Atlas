@@ -1405,6 +1405,48 @@
       ]
     },
     {
+      "name": "Telemetry",
+      "group": "General",
+      "description": "Turns Windows telemetry and the Customer Experience Improvement Program on or off. Disable stops the DiagTrack service, which sends diagnostic data to Microsoft. Enable lets Windows choose the diagnostic level again and starts DiagTrack automatically.",
+      "elevation": "Admin",
+      "noStateRecord": false,
+      "menu": false,
+      "launcher": null,
+      "warning": null,
+      "states": [
+        {
+          "name": "Disable",
+          "stateValue": 0,
+          "launcher": "3. General Configuration\\Telemetry\\Disable Telemetry (default).cmd",
+          "reboot": "None",
+          "work": {
+            "registry": 3,
+            "services": 2,
+            "scheduledTasks": 0,
+            "machineAction": null,
+            "userAction": null,
+            "action": null,
+            "user": false
+          }
+        },
+        {
+          "name": "Enable",
+          "stateValue": 1,
+          "launcher": "3. General Configuration\\Telemetry\\Enable Telemetry.cmd",
+          "reboot": "None",
+          "work": {
+            "registry": 3,
+            "services": 1,
+            "scheduledTasks": 0,
+            "machineAction": null,
+            "userAction": null,
+            "action": null,
+            "user": false
+          }
+        }
+      ]
+    },
+    {
       "name": "TimerResolution",
       "group": "General",
       "description": "Adds or removes an Atlas scheduled task that keeps the global timer resolution high.",
