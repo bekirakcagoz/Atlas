@@ -1,24 +1,6 @@
-<h1 align="center">
-  <a href="https://atlasos.net"><img src="https://gcore.jsdelivr.net/gh/Atlas-OS/branding@main/banners/banner-v3.png" alt="Atlas" width="800"></a>
-</h1>
-<p align="center">
-  <a href="https://github.com/Atlas-OS/Atlas/blob/main/LICENSE"><img alt="Licence" src="https://img.shields.io/github/license/atlas-os/atlas?style=for-the-badge&logo=github&color=1A91FF" /></a>
-  <a href="https://github.com/Atlas-OS/Atlas/graphs/contributors"><img alt="Contributors" src="https://img.shields.io/github/contributors/atlas-os/atlas?style=for-the-badge&color=1A91FF" /></a>
-  <a href="https://github.com/Atlas-OS/Atlas/releases/latest"><img alt="Release" src="https://img.shields.io/github/release/atlas-os/atlas?style=for-the-badge&color=1A91FF" /></a>
-  <a href="https://github.com/Atlas-OS/Atlas/actions/workflows/build.yml"><img alt="Build Atlas package workflow status" src="https://img.shields.io/github/actions/workflow/status/atlas-os/atlas/build.yml?branch=main&style=for-the-badge&logo=github&label=Build" /></a>
-  <a href="https://github.com/Atlas-OS/.github/blob/0507d2243681b7e1f5689ec1662f3bec8b4e994a/profile/CODE_OF_CONDUCT.md"><img alt="Code of Conduct" src="https://img.shields.io/badge/Contributor%20Covenant-2.1-4baaaa.svg?style=for-the-badge&color=1A91FF" /></a>
-</p>
+<h1 align="center">Personal Build</h1>
+<p align="center">A personal modification of Windows 11, forked from <a href="https://github.com/Atlas-OS/Atlas">Atlas-OS/Atlas</a> (GNU GPL v3.0).</p>
 <p align="center">An open and lightweight modification to Windows, designed to optimise performance, privacy and usability.</p>
-
-<p align="center">
-  <a href="https://atlasos.net">🌐 Website</a>
-  •
-  <a href="https://atlasos.net/docs/">📚 Documentation</a>
-  •
-  <a href="https://atlasos.net/discord">☎️ Discord</a>
-  •
-  <a href="https://github.com/Atlas-OS/Atlas/discussions">💬 Discussions</a>
-</p>
 
 <p align="center">
   <picture>
