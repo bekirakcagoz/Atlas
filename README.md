@@ -1,4 +1,4 @@
-<h1 align="center">Personal Build</h1>
+<h1 align="center">FuckinTosh</h1>
 <p align="center">A personal modification of Windows 11, forked from <a href="https://github.com/Atlas-OS/Atlas">Atlas-OS/Atlas</a> (GNU GPL v3.0).</p>
 <p align="center">An open and lightweight modification to Windows, designed to optimise performance, privacy and usability.</p>
 
